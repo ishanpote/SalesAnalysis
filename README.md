@@ -17,7 +17,6 @@ The visual report follows a top-down narrative layout: **"Identifying Engines of
 3. **Chronological Trends (Line Chart):** A continuous line trend tracking sales seasonality over order dates, highlighting monthly surges to support data-driven logistics and demand forecasting.
 
 ### Dashboard Performance Screenshot:
-*(Run your finished Power BI dashboard, capture a screenshot, save it into this repository, and replace the placeholder image below)*
 ![Executive Dashboard Performance Summary](https://images.unsplash.com/photo-1551288049-bebda4e38f71?q=80&w=1000&auto=format&fit=crop)
 
 ---
