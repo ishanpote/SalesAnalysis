@@ -7,6 +7,12 @@ The dashboard is built entirely using the **Sample - Superstore** dataset inside
 
 ---
 
+## 📊 Dashboard Preview
+![Dashboard Screenshot](Dashboard.png)
+> *Add your dashboard screenshot here - Replace with the actual dashboard image*
+
+---
+
 ## 📊 Dashboard Architecture & Storyboard
 The visual report follows a top-down narrative layout: **"Identifying Engines of Growth and Drivers of Profit Leakage"**. It maps data trends into three logical layers:
 
@@ -21,18 +27,31 @@ The visual report follows a top-down narrative layout: **"Identifying Engines of
 ---
 
 ## 📂 Repository File Structure
-```text
-├── README.md                      # Strategic documentation and storytelling insights
-├── Sales_Performance_Report.pdf   # Exported static PDF snapshot of the interactive dashboard
-├── superstore_data_prep.py        # Python automated data preprocessing script
-└── Sample - Superstore.csv        # Source transactional dataset utilized for chart generation
 ```
+SalesAnalysis/
+├── README.md                          # Project documentation and dashboard overview
+├── Dashboard.png                      # Visual screenshot of the Power BI dashboard
+├── Sales_Performance_Report.pdf       # Exported static PDF snapshot for sharing
+├── superstore_data_prep.py            # Python data preprocessing and ETL script
+└── Sample - Superstore.csv            # Source transactional dataset (raw data)
+```
+
+### File Descriptions
+
+| File | Purpose | Format |
+|------|---------|--------|
+| `README.md` | Complete project documentation and insights | Markdown |
+| `Dashboard.png` | Visual representation of the interactive dashboard | PNG Image |
+| `Sales_Performance_Report.pdf` | Static PDF export for stakeholder sharing | PDF |
+| `superstore_data_prep.py` | Python script for data cleaning and transformation | Python |
+| `Sample - Superstore.csv` | Raw transactional data from Superstore | CSV |
 
 ---
 
 ## 🛠️ Technologies & Tools
 - **Power BI** - Interactive dashboard visualization and data modeling
-- **Python** - Data preprocessing and ETL automation
+- **Python 3.x** - Data preprocessing and ETL automation
+- **Pandas** - Data manipulation and analysis
 - **CSV** - Source data format for analysis
 
 ---
@@ -42,11 +61,32 @@ The visual report follows a top-down narrative layout: **"Identifying Engines of
 - Regional performance analysis and opportunity identification
 - Seasonal trends and demand patterns
 - High-margin vs. low-margin product identification
+- Sales performance tracking across time periods
 
 ---
 
 ## 🚀 How to Use
-1. Review the `Sales_Performance_Report.pdf` for a static snapshot of the dashboard
-2. Examine `superstore_data_prep.py` to understand the data preprocessing pipeline
-3. Analyze `Sample - Superstore.csv` for raw transactional data
-4. Open the Power BI dashboard for interactive exploration and drill-down analysis
+1. **View the Dashboard Screenshot:** Check `Dashboard.png` for a quick visual overview
+2. **Review the Report:** Open `Sales_Performance_Report.pdf` for a static snapshot
+3. **Explore the Data:** Analyze `Sample - Superstore.csv` for raw transactional records
+4. **Understand the Pipeline:** Examine `superstore_data_prep.py` to see the preprocessing logic
+5. **Interactive Analysis:** Open the Power BI file for real-time exploration and drill-down capabilities
+
+---
+
+## 📋 Prerequisites
+- Power BI Desktop (for interactive dashboard access)
+- Python 3.7+ (for running the preprocessing script)
+- Basic understanding of SQL/Power BI for data analysis
+
+---
+
+## 💡 Notes
+- The dashboard is based on the built-in "Sample - Superstore" dataset in Power BI
+- All data preprocessing is automated through the Python script
+- The dashboard is optimized for executive-level reporting and KPI tracking
+
+---
+
+## 📧 Contact & Support
+For questions or feedback regarding this project, please reach out or open an issue in the repository.
